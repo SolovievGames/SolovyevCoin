@@ -1,0 +1,2 @@
+# SolovyevCoin
+SolovyevCoin Game
